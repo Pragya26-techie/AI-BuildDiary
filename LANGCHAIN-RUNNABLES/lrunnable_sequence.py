@@ -15,8 +15,13 @@ model = ChatOllama(model="llama3.2:1b")
 
 parser = StrOutputParser()
 
+prompt2 = PromptTemplate(
+    template = 'Explain the follwoing joke - {text}',
+    input_variable = ['text']
+)
+
 # chain = RunnableSequence(prompt,model,parser)
-chain = prompt | model | parser
+chain = prompt | model | parser | prompt2 | model | parser
 
 print(chain.invoke({'topic':'AI'}))
 
