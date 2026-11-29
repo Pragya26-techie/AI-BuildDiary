@@ -25,4 +25,4 @@ chain = prompt | model | parser | prompt2 | model | parser
 
 print(chain.invoke({'topic':'AI'}))
 
-# note- runnable sequence aur | same hi kam krte hai
+# note- runnable sequence aur | same hi kam krte hai,ye last wale prompt ka result show krega-> joke aur expalnation sath me nhi 
