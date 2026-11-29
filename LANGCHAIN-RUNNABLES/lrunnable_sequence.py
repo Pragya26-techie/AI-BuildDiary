@@ -19,3 +19,5 @@ parser = StrOutputParser()
 chain = prompt | model | parser
 
 print(chain.invoke({'topic':'AI'}))
+
+# note- runnable sequence aur | same hi kam krte hai
