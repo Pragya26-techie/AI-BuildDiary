@@ -16,3 +16,5 @@ langchain-chroma
 pymupdf
 langchain_huggingface
 pydantic
+chromadb
+JinaEmbeddings
