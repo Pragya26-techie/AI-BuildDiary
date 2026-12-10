@@ -17,4 +17,4 @@ pymupdf
 langchain_huggingface
 pydantic
 chromadb
-JinaEmbeddings
+
